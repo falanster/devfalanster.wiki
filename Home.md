@@ -1,9 +1,25 @@
-Як разгарнуць праект на лакальным серверы:
+Як разгарнуць праект на лакальным серверы.
 
-1. Зрабіць дампбазы з актыўнага сервера. - https://falanster.by/be/admin/config/system/backup_migrate
-2. Скапіраваць канфіг з /sites/default/default.settings.php у /sites/default/settings.php (шлях абазначаны з карнявой папкі друпал інсталяцыі)
-3. https://github.com/falanster/devfalanster - кланіраваць рэпазіторый на свой віртуальны хост
-4. Забраць файл .htaccess з [.htaccess](https://github.com/falanster/devfalanster/wiki/.htaccess)
-5. Закаменціць у файле .htaccess радок з Options +SymLinksIfOwnerMatch
-6. Раскаменціць у файле .htaccess радок з Options +FollowSymLinks
-7. Не забыць расшарыць /sites/default/files для запісу
+Шагі прапісаны зыходзячы з таго, што хутчэй за ўсё ў вас Windows:
+1. Усталяваць https://www.virtualbox.org/ 
+2. Усталяваць на яго Ubuntu 16.04 
+3. Усталяваць асяродак і Друпал 7.59. Гайд https://abc-server.com/ru/blog/administration/install-drupal/
+4. Разгарнуць ftest. Глядзець гайд па разгортванню ў вікі. 
+Браць базу тут https://github.com/Omeljusik/Hello-world/blob/master/fsite-baza.gz
+Важна:
+ОС Ubuntu 16.04 (мінімум памылак і праблем з усталёўкай ftest  мінавіта на гэту ОС па нашэму гайду)
+Cms Drupal 7
+
+Дадатковая інфармацыя:
+Гайд для ўсталёўкі phpmyadmin https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04
+
+Для працы з Ubuntu хутчэй за ўсё вам спатрэбяцца каманды:
+- sudo -i  выконванне дзеянняў у кансолі пад правамі рута
+- chmod 0777 -R /papka- снять права root с папок ці файлаў
+- pkexec chmod 0440 /папка - Чтобы вернуть права на папку root
+- sudo apt-get install назва_праграмы - усталяваць праграму
+- sudo apt-get update
+- sudo apt-get upgrade
+- sudo service apache2 restart
+- в командной панели выполнить команду sudo -i, чтобы продолжить давать команды от имени root.
+- gedit [шлях да файла] - правіць файлы
