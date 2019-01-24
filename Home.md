@@ -14,6 +14,7 @@ Cms Drupal 7
 Гайд для ўсталёўкі phpmyadmin https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04
 
 Для працы з Ubuntu хутчэй за ўсё вам спатрэбяцца каманды:
+- ctrl+alt+t - адчыніць кансоль
 - sudo -i  выконванне дзеянняў у кансолі пад правамі рута
 - chmod 0777 -R /papka- снять права root с папок ці файлаў
 - pkexec chmod 0440 /папка - Чтобы вернуть права на папку root
